@@ -19,3 +19,9 @@ A aplicação terá as seguintes etapas:
 ## Diagrama UML
 
 Diagrama UML: https://app.diagrams.net/#G1E8E7aAq8NhngZuvtxMTNAuN726aCIZsV
+
+## Organização das tarefas
+
+Utilizamos a ferramenta "Projects" do próprio Github para organizarmos as tarefas que cada um foi responsável. Além disso, implementamos um método de trabalho em que o código só seria incrementado na 'main' com a revisão de algum outro colaborador.
+
+O link do Projeto está disponível em: https://github.com/orgs/POO-I-Turma-853-Grupo-04/projects/1
