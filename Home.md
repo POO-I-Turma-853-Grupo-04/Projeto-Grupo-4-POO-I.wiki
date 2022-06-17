@@ -4,6 +4,6 @@ Nesse projeto, criamos uma aplicação que simula um valor de empréstimo para o
 
 A aplicação terá as seguintes etapas:
 1. O usuário entrará com os seus dados pessoais
-> * CPF
+   * CPF
 
 Diagrama UML: https://app.diagrams.net/#G1E8E7aAq8NhngZuvtxMTNAuN726aCIZsV
