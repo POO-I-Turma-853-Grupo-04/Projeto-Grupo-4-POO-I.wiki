@@ -1,8 +1,12 @@
+# Introdução
+
 Nesse projeto, criamos uma aplicação que faz uma simulação de empréstimo para o cliente.
 
 O projeto foi uma atividade final do módulo de POO I - 
 
-## Detalhamento do projeto
+# Detalhamento do projeto
+
+## Como ele funciona
 
 A aplicação terá as seguintes etapas:
 1. O usuário entrará com os seus dados pessoais
