@@ -18,7 +18,9 @@ A aplicação terá as seguintes etapas:
 
 ## Diagrama UML
 
-Diagrama UML: https://app.diagrams.net/#G1E8E7aAq8NhngZuvtxMTNAuN726aCIZsV
+Construímos um diagrama UML para representarmos nossas classes do projeto e como elas estão relacionadas entre si. Utilizamos a plataforma do [Flowchart Maker & Online Diagram Software](https://app.diagrams.net/).
+
+O Diagrama UML está disponível em: https://app.diagrams.net/#G1E8E7aAq8NhngZuvtxMTNAuN726aCIZsV
 
 ## Organização das tarefas
 
