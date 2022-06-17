@@ -1,5 +1,3 @@
-# Welcome to the Projeto-Grupo-4-POO-I wiki!
-
 Nesse projeto, criamos uma aplicação que faz uma simulação de empréstimo para o cliente.
 
 O projeto foi uma atividade final do módulo de POO I - 
