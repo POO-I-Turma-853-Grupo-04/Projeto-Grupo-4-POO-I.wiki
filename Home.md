@@ -1,8 +1,12 @@
 # Introdução
 
-Nesse projeto, criamos uma aplicação que faz uma simulação de empréstimo para o cliente.
+O projeto foi uma atividade final do módulo de POO I (Programação Orientada a Objetos I | C#) do Grupo 04 da Turma 853 | Web Full Stack da Let's Code.
 
-O projeto foi uma atividade final do módulo de POO I - 
+O grupo 04 foi composto por [Beatriz Tavernaro](https://github.com/beatavernaro), [Fabio Yamashita](https://github.com/fabioyamashita) e Felipe Ferreira de Andrade.
+
+# Objetivo
+
+Neste projeto, criamos uma aplicação que faz uma simulação de empréstimo para o cliente, oferecendo algumas opções de valores, taxas e prazos.
 
 # Detalhamento do projeto
 
